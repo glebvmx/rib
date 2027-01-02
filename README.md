@@ -7,7 +7,7 @@
 
 Two protocols may propose the same prefix. Route selection needs a stable answer even if their updates arrive in different orders.
 
-**Planning stage.** This repository describes a proposed library for [Qedran](https://github.com/glebvmx/rattler). It has no executable, checked protocol proofs or release.
+**Planning stage.** This repository describes a proposed library for [Qedran](https://github.com/glebvmx/qedran). It has no executable, checked protocol proofs or release.
 
 [Design](DESIGN.md) · [Roadmap](ROADMAP.md) · [Proof goals](PROOFS.md) · [RFC scope](docs/RFC.md) · [Next task](HANDOFF.md)
 
@@ -21,4 +21,4 @@ Offer 192.0.2.0/24 twice with different producers and preferences 100 and 200. R
 
 AnTT checks individual properties against explicit models and assumptions. The language's positioning makes no claim of full compiler correctness or verification of this design.
 
-[Apache-2.0](LICENSE) · [Brand guide](https://github.com/glebvmx/rattler/blob/main/BRAND.md)
+[Apache-2.0](LICENSE) · [Brand guide](https://github.com/glebvmx/qedran/blob/main/BRAND.md)
